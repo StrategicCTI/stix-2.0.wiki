@@ -17,10 +17,10 @@ This lends simplicity and maintainability to the data model but would not be vis
 * Version
 * Title
 * Description
-* Alternative_IDs
-* Confidence???
+* Alternative_ID
+* Confidence??? (not applicable to all IDable constructs)
 * Information_Source
-* Handling
+* Data_Markings
 
 ### List of core "IDable" constructs
 
@@ -32,11 +32,11 @@ This lends simplicity and maintainability to the data model but would not be vis
 * ExploitTargetBaseType
 * CourseOfActionBaseType
 * ReportBaseType
+* cyboxObservableType
 * IdentityType
 * StructuredTextType
-* KillChainType
-* KillChainPhaseType
-* ObservableType
+* KillChainType???
+* KillChainPhaseType???
 
 CybOX IDable constructs:
 
@@ -47,6 +47,17 @@ CybOX IDable constructs:
 * BaseObjectPropertyGroup
 * LocationType
 * DataSegmentType
+
+
+Actions:
+
+* Create a new IDableConstruct class in stixCommon with properties for the shared properties listed above
+* Create new VersionType enumeration in stixCommon with a single literal of "stix-2.0"
+* Modify each IDableConstruct extension point base type (e.g. IndicatorBaseType) for the IDableConstruct types identified above by making them extensions of the IDableConstruct class and removing any property definitions that are redundant with the shared properties defined on the IDableConstruct class
+* Modify each of the IDableConstruct types identified above by removing anyObservable property definitions that are redundant with the shared properties defined on the IDableConstruct class
+
+
+Significantly simplifies the model and removes a TON of redundant property specifications.
 
 ## Proposed Model
 
@@ -60,3 +71,5 @@ CybOX IDable constructs:
 
 
 ## Open Questions
+
+* Should Data Markings be applicable for all IDable constructs or only at STIX "top-level" core constructs (Indicator, TTP, etc.)?
