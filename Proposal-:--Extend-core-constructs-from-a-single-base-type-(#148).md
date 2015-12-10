@@ -24,6 +24,7 @@ This lends simplicity and maintainability to the data model but would not be vis
 
 ### List of core "IDable" constructs
 
+* STIXType (Package)
 * IndicatorBaseType
 * IncidentBaseType
 * TTPBaseType
