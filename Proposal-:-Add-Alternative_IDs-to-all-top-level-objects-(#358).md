@@ -1,7 +1,7 @@
 
 ## Issue Summary
 
-
+This is the same issue as "[](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:-Add-%22External_ID%22-field-to-all-major-components-(%23187))"
 ## Proposed
 
 
