@@ -33,11 +33,11 @@ This lends simplicity and maintainability to the data model but would not be vis
 * ExploitTargetBaseType
 * CourseOfActionBaseType
 * ReportBaseType
-* cyboxObservableType
+* ObservableBaseType
 * IdentityType
 * StructuredTextType
-* KillChainType???
-* KillChainPhaseType???
+* KillChainType
+* KillChainPhaseType
 
 CybOX IDable constructs:
 
