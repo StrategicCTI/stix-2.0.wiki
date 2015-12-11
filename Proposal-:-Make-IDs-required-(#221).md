@@ -17,7 +17,7 @@ Dependent on resolving Issue [#148](https://github.com/STIXProject/schemas/issue
 * cyboxObservableType
 * IdentityType
 * StructuredTextType
-* KillChainTyp
+* KillChainType
 * KillChainPhaseType
 
 Making IDs required would force all instances of the above constructs to always include ID properties with set values.
