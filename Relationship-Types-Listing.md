@@ -12,7 +12,6 @@ Current
 * Related Report
 * Related Identity
 * Related Kill Chain Phase
-* Related Kill Chain
 * Related Package???
 
 
