@@ -35,17 +35,28 @@ This lends simplicity and maintainability to the data model but would not be vis
 * TTPBaseType (this is an abstract extension point)
   * TTPType (this is the concrete STIX class)
     * AttackPatternType (Presumes approval of [proposal for issue #???]())
+    * MalwareInstanceType (Presumes approval of [proposal for issue #???]())
+    * ExploitType (Presumes approval of [proposal for issue #???]())
+    * InfrastructureType (Presumes approval of [proposal for issue #???]())
+    * AttackToolInformationType (Presumes approval of [proposal for issue #???]())
+    * PersonaType (Presumes approval of [proposal for issue #???]())
+    * KillChainType (Presumes approval of [proposal for issue #???]())
+    * KillChainPhaseType (Presumes approval of [proposal for issue #???]())
 * ThreatActorBaseType (this is an abstract extension point)
   * ThreatActorType (this is the concrete STIX class)
 * CampaignBaseType (this is an abstract extension point)
   * CampaignType (this is the concrete STIX class)
 * ExploitTargetBaseType (this is an abstract extension point)
   * ExploitTargetType (this is the concrete STIX class)
+    * VulnerabilityType (Presumes approval of [proposal for issue #???]())
+    * WeaknessType (Presumes approval of [proposal for issue #???]())
+    * ConfigurationType (Presumes approval of [proposal for issue #???]())
 * CourseOfActionBaseType (this is an abstract extension point)
   * CourseOfActionType (this is the concrete STIX class)
 * ReportBaseType (this is an abstract extension point)
   * ReportType (this is the concrete STIX class)
 * ObservableBaseType
+  * ObservableType (Presumes approval of [proposal for issue #???]())
 * IdentityType
 * StructuredTextType
 * KillChainType
