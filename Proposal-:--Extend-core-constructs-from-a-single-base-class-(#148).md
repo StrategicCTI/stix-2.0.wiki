@@ -21,7 +21,7 @@ This lends simplicity and maintainability to the data model but would not be vis
 
 ### List of properties explicitly not shared on the base class
 
-* Idref (this solution presumes that issue [#201](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other)
+* Idref (this solution presumes that issue [#201](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other thus eliminating the need for the idref property)
 * Confidence (not applicable to all IDable constructs and so will be added only to those appropriate)
 * Information_Source (presumes that issue [#233](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)) will be resolved to abstract Source to its own IDable construct level, that issue [#291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)) will be resolved to abstract relationships to their own IDable construct level and that issue [#201](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other)
 
