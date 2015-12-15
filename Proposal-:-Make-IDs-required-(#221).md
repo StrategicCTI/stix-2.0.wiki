@@ -1,6 +1,8 @@
 
 ## Issue Summary
 
+**_the below needs updated_**
+
 Currently the parsing of STIX content is complicated by an uncertainty whether or not constructs that are allowed to have IDs specified actually have them specified.
 
 Dependent on resolving Issue [#148](https://github.com/STIXProject/schemas/issues/148) according to the proposal outlined [here[(https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:--Extend-core-constructs-from-a-single-base-type-(%23148)), the set of constructs that this change would affect are:
