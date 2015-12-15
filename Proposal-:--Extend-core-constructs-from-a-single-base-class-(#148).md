@@ -68,7 +68,7 @@ This lends simplicity and maintainability to the data model but would not be vis
 * VictimType (Presumes approval of [proposal for issue #???]())
 * SourceType (Presumes approval of [proposal for issue #???]())
 
-CybOX IDable constructs:
+CybOX IDable constructs (this list is not asserted as complete):
 
 * EventType
 * ActionType
