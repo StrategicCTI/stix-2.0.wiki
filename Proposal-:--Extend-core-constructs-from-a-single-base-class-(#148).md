@@ -27,7 +27,7 @@ This lends simplicity and maintainability to the data model but would not be vis
 
 ### List of core "IDable" constructs
 
-* STIXType (Package)
+* PackageType (Presumes approval of [proposal for issue #???]())
 * IndicatorBaseType
 * IncidentBaseType
 * TTPBaseType
@@ -41,6 +41,12 @@ This lends simplicity and maintainability to the data model but would not be vis
 * StructuredTextType
 * KillChainType
 * KillChainPhaseType
+* AssertionType (Presumes approval of [proposal for issue #???]())
+* RelationshipBaseType (Presumes approval of [proposal for issue #???]())
+  * There will be various specific relationship types derived from the base type
+* SightingType (Presumes approval of [proposal for issue #???]())
+* VictimType (Presumes approval of [proposal for issue #???]())
+* SourceType (Presumes approval of [proposal for issue #???]())
 
 CybOX IDable constructs:
 
