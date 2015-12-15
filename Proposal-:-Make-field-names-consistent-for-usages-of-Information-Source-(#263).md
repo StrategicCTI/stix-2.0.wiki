@@ -4,6 +4,7 @@
 
 ## Proposed
 
+explain how breaking Source and relationships out into separate IDable constructs and adding a "RelatedSourceType" relationship type resolves this issue.
 
 ## Proposed Model
 
