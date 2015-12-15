@@ -5,6 +5,8 @@
 ## Proposed
 
 
+Remove Short_Description property from all STIX classes.
+
 ## Proposed Model
 
 
