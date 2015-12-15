@@ -28,12 +28,12 @@ This lends simplicity and maintainability to the data model but would not be vis
 ### List of core "IDable" constructs
 
 * PackageType (Presumes approval of [proposal for issue #???]())
-* IndicatorBaseType (this is an abstract extension point)
-  * IndicatorType (this is the concrete STIX class)
-* IncidentBaseType(this is an abstract extension point)
-  * IncidentType (this is the concrete STIX class)
-* TTPBaseType (this is an abstract extension point)
-  * TTPType (this is the concrete STIX class)
+* **IndicatorBaseType** (this is an abstract extension point)
+  * **IndicatorType** (this is the concrete STIX class)
+* **IncidentBaseType**(this is an abstract extension point)
+  * **IncidentType** (this is the concrete STIX class)
+* **TTPBaseType** (this is an abstract extension point)
+  * **TTPType** (this is the concrete STIX class)
     * AttackPatternType (Presumes approval of [proposal for issue #???]())
     * MalwareInstanceType (Presumes approval of [proposal for issue #???]())
     * ExploitType (Presumes approval of [proposal for issue #???]())
@@ -42,25 +42,22 @@ This lends simplicity and maintainability to the data model but would not be vis
     * PersonaType (Presumes approval of [proposal for issue #???]())
     * KillChainType (Presumes approval of [proposal for issue #???]())
     * KillChainPhaseType (Presumes approval of [proposal for issue #???]())
-* ThreatActorBaseType (this is an abstract extension point)
-  * ThreatActorType (this is the concrete STIX class)
-* CampaignBaseType (this is an abstract extension point)
-  * CampaignType (this is the concrete STIX class)
-* ExploitTargetBaseType (this is an abstract extension point)
-  * ExploitTargetType (this is the concrete STIX class)
+* **ThreatActorBaseType** (this is an abstract extension point)
+  * **ThreatActorType** (this is the concrete STIX class)
+* **CampaignBaseType** (this is an abstract extension point)
+  * **CampaignType** (this is the concrete STIX class)
+* **ExploitTargetBaseType** (this is an abstract extension point)
+  * **ExploitTargetType** (this is the concrete STIX class)
     * VulnerabilityType (Presumes approval of [proposal for issue #???]())
     * WeaknessType (Presumes approval of [proposal for issue #???]())
     * ConfigurationType (Presumes approval of [proposal for issue #???]())
-* CourseOfActionBaseType (this is an abstract extension point)
-  * CourseOfActionType (this is the concrete STIX class)
-* ReportBaseType (this is an abstract extension point)
-  * ReportType (this is the concrete STIX class)
+* **CourseOfActionBaseType** (this is an abstract extension point)
+  * **CourseOfActionType** (this is the concrete STIX class)
+* **ReportBaseType** (this is an abstract extension point)
+  * **ReportType** (this is the concrete STIX class)
 * ObservableBaseType
   * ObservableType (Presumes approval of [proposal for issue #???]())
-* IdentityType
-* StructuredTextType
-* KillChainType
-* KillChainPhaseType
+* **IdentityType**
 * AssertionType (Presumes approval of [proposal for issue #???]())
 * RelationshipBaseType (Presumes approval of [proposal for issue #???]())
   * There will be various specific relationship types derived from the base type
@@ -83,8 +80,7 @@ Actions:
 
 * Create a new IDableConstruct class in stixCommon with properties for the shared properties listed above
 * Create new VersionType enumeration in stixCommon with a single literal of "stix-2.0"
-* Modify each IDableConstruct extension point base type (e.g. IndicatorBaseType) for the IDableConstruct types identified above by making them extensions of the IDableConstruct class and removing any property definitions that are redundant with the shared properties defined on the IDableConstruct class
-* Modify each of the IDableConstruct types identified above by removing anyObservable property definitions that are redundant with the shared properties defined on the IDableConstruct class
+* Modify each IDableConstruct type (e.g. IndicatorBaseType) identified above by making them specializations of the IDableConstructType class and removing any property definitions that are redundant with the shared properties defined on the IDableConstruct class
 
 
 Significantly simplifies the model and removes a TON of redundant property specifications.
