@@ -28,14 +28,23 @@ This lends simplicity and maintainability to the data model but would not be vis
 ### List of core "IDable" constructs
 
 * PackageType (Presumes approval of [proposal for issue #???]())
-* IndicatorBaseType
-* IncidentBaseType
-* TTPBaseType
-* ThreatActorBaseType
-* CampaignBaseType
-* ExploitTargetBaseType
-* CourseOfActionBaseType
-* ReportBaseType
+* IndicatorBaseType (this is an abstract extension point)
+  * IndicatorType (this is the concrete STIX class)
+* IncidentBaseType(this is an abstract extension point)
+  * IncidentType (this is the concrete STIX class)
+* TTPBaseType (this is an abstract extension point)
+  * TTPType (this is the concrete STIX class)
+    * AttackPatternType (Presumes approval of [proposal for issue #???]())
+* ThreatActorBaseType (this is an abstract extension point)
+  * ThreatActorType (this is the concrete STIX class)
+* CampaignBaseType (this is an abstract extension point)
+  * CampaignType (this is the concrete STIX class)
+* ExploitTargetBaseType (this is an abstract extension point)
+  * ExploitTargetType (this is the concrete STIX class)
+* CourseOfActionBaseType (this is an abstract extension point)
+  * CourseOfActionType (this is the concrete STIX class)
+* ReportBaseType (this is an abstract extension point)
+  * ReportType (this is the concrete STIX class)
 * ObservableBaseType
 * IdentityType
 * StructuredTextType
