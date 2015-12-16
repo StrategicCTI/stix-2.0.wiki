@@ -8,12 +8,13 @@
 ## Proposed Model
 
 
+## Examples
 
-## JSON Schema Serialization snippets
+### JSON Schema Serialization snippets
 
 
 
-## JSON Serialization example snippets
+### JSON Serialization example snippets
 
 
 ## Open Questions
