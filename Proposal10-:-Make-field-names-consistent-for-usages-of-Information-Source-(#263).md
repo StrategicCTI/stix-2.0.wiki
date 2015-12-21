@@ -8,7 +8,7 @@ explain how breaking Source and relationships out into separate IDable construct
 
 ## Proposed Model
 
-
+![](https://github.com/StrategicCTI/stix-2.0/raw/master/Source-centric.jpg)
 
 ## JSON Schema Serialization snippets
 
