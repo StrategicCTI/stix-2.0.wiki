@@ -9,13 +9,17 @@ Require these sorts of relationships to be explicitly specified using appropriat
 
 ## Proposed Model
 
+## Examples
+
+Show a stix 1.2 example of indicator with embedded TTP
+
+Show new stix 2.0 using example content from proposal 1
+
+### JSON Schema Serialization snippets
 
 
-## JSON Schema Serialization snippets
 
-
-
-## JSON Serialization example snippets
+### JSON Serialization example snippets
 
 
 ## Open Questions
