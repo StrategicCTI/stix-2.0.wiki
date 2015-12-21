@@ -15,7 +15,7 @@ simple indicator
 
 simple Source
 
-simple Related_Source relationship from Indicator to Source
+simple Related_Source relationship from Indicator to Source with Relationship_Nature ="Has Source"
 
 
 
