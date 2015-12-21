@@ -89,6 +89,7 @@ Significantly simplifies the model and removes a TON of redundant property speci
 ## Proposed Model
 
 
+![](https://github.com/StrategicCTI/stix-2.0/blob/master/IDableConstructType.jpg)
 
 ## JSON Schema Serialization snippets
 
