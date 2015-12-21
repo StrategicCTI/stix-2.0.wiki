@@ -9,7 +9,7 @@ This issue gets settled by the set of IDable constructs selected in the approval
 
 ## Proposed Model
 
-
+![](https://github.com/StrategicCTI/stix-2.0/raw/master/IDableConstruct-centric.jpg)
 
 ## JSON Schema Serialization snippets
 
