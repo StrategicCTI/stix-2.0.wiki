@@ -10,6 +10,9 @@
 
 ## Proposed Model
 
+![](https://github.com/StrategicCTI/stix-2.0/raw/master/TTP-centric.jpg)
+
+
 ## Examples
 
 example from proposal 1
