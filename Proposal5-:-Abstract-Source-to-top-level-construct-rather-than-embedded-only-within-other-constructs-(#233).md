@@ -12,7 +12,9 @@ note that field name differences for information source are no longer relevant w
 ## Examples
 
 simple indicator
+
 simple Source
+
 simple Related_Source relationship from Indicator to Source
 
 
