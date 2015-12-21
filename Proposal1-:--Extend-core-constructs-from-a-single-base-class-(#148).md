@@ -91,11 +91,20 @@ Significantly simplifies the model and removes a TON of redundant property speci
 
 ![](https://github.com/StrategicCTI/stix-2.0/blob/master/IDableConstructType.jpg)
 
-## JSON Schema Serialization snippets
+
+## Examples
+
+simple TTP with id, timestamp, title
+
+simple indicator with id, timestamp, title, Indicator_Type
+
+simple Related_TTP relationship from the Indicator to the TTP with id, timestamp, confidence, and Relationship_nature = "Indicated TTP"
+
+### JSON Schema Serialization snippets
 
 
 
-## JSON Serialization example snippets
+### JSON Serialization example snippets
 
 
 ## Open Questions
