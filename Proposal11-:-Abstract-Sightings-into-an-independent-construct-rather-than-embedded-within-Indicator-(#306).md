@@ -7,6 +7,11 @@
 
 ## Proposed Model
 
+![](https://github.com/StrategicCTI/stix-2.0/raw/master/Indicator-centric.jpg)
+
+
+![](https://github.com/StrategicCTI/stix-2.0/raw/master/Sighting-centric.jpg)
+
 ## Examples
 
 simple +1 Quick Sighting with id, timestamp and To
