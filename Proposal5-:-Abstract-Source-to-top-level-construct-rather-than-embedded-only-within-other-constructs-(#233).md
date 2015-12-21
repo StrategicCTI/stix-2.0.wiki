@@ -8,12 +8,20 @@
 ## Proposed Model
 
 
+note that field name differences for information source are no longer relevant with abstracting Source and Relationships
+## Examples
 
-## JSON Schema Serialization snippets
+simple indicator
+simple Source
+simple Related_Source relationship from Indicator to Source
 
 
 
-## JSON Serialization example snippets
+### JSON Schema Serialization snippets
+
+
+
+### JSON Serialization example snippets
 
 
 ## Open Questions
