@@ -10,6 +10,10 @@
 
 ## Proposed Model
 
+
+![](https://github.com/StrategicCTI/stix-2.0/raw/master/Observable-centric.jpg)
+
+
 ## Examples
 
 simple file hash with id, timestamp, title
