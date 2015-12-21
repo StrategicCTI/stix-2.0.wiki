@@ -32,7 +32,7 @@ Dependent on resolving Issue [#148](https://github.com/STIXProject/schemas/issue
 
 ## Proposed Model
 
-
+![](https://github.com/StrategicCTI/stix-2.0/raw/master/IDableConstructType.jpg)
 
 ## JSON Schema Serialization snippets
 
