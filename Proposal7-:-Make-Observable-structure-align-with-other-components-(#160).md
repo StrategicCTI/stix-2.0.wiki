@@ -4,19 +4,21 @@
 
 ## Proposed
 
-* Create new abstract ObservableBaseType class in stixCommon as specialization of IDableConstructType.
 * Create new "observable" package/namespace
-* Create new cyboxObservableType class in "observable" package/namespace as specialization of both IDableConstructType and CYBOX:cybox_core:ObservableType.
+* Create new cyboxObservationType class in "observable" package/namespace as specialization of both IDableConstructType and CYBOX:cybox_core:ObservableType.
+
 
 ## Proposed Model
 
+## Examples
+
+simple file hash with id, timestamp, title
+
+### JSON Schema Serialization snippets
 
 
-## JSON Schema Serialization snippets
 
-
-
-## JSON Serialization example snippets
+### JSON Serialization example snippets
 
 
 ## Open Questions
