@@ -19,13 +19,21 @@
 
 ## Proposed Model
 
+## Examples
+
+Use indicator+ttp+relationship example from proposal 1
+
+use example from proposal 5
+
+simple Threat Actor ; ttp example proposal 1; simple Related_TTP relationship from TA to TTP with Relationship_Nature = "Observed TTP"
+
+use example from "Report refactoring" proposal
+
+### JSON Schema Serialization snippets
 
 
-## JSON Schema Serialization snippets
 
-
-
-## JSON Serialization example snippets
+### JSON Serialization example snippets
 
 
 ## Open Questions
