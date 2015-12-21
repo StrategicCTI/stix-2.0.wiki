@@ -24,12 +24,19 @@ This proposal presumes the approval of the proposal to "[Extend core constructs 
 ## Proposed Model
 
 
+## Examples
 
-## JSON Schema Serialization snippets
+simple Indicator with Alternative ID
+
+simple Incident with Alternative_ID
+
+simple Campaign with Alternative_ID
+
+### JSON Schema Serialization snippets
 
 
 
-## JSON Serialization example snippets
+### JSON Serialization example snippets
 
 
 ## Open Questions
