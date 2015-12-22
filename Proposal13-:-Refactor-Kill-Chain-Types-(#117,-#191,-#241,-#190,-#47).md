@@ -9,11 +9,11 @@
 
 ## Examples
 
-specify LM kill chain
+Example #1: specifying the LM kill chain
 
-simple indicator (from proposal 1) with simple RelatedKillChainPhase relationship to phase in LM kill chain
+Example #2: simple indicator with simple RelatedKillChainPhase relationship to phase in LM kill chain
 
-Simple TTP (from proposal 1) with simple RelatedKillChainPhase relationship to phase in LM kill chain
+Example #3: simple TTP with simple RelatedKillChainPhase relationship to phase in LM kill chain
 
 
 ### JSON Serialization example snippets
