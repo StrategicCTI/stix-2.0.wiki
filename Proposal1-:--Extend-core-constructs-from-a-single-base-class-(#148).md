@@ -112,4 +112,6 @@ simple Related_TTP relationship from the Indicator to the TTP with id, timestamp
 
 ## Open Questions
 
+* Should Timestamp be required?
+* Should Version be required?
 * Should Data Markings be applicable for all IDable constructs or only at STIX "top-level" core constructs (Indicator, TTP, etc.)?
