@@ -97,11 +97,11 @@ Significantly simplifies the model and removes a TON of redundant property speci
 
 ## Examples
 
-Example #1: simple TTP with id, timestamp, title
+Example #1: simple TTP
 
-Example #2: simple indicator with id, timestamp, title, pattern, Indicator_Type
+Example #2: simple indicator
 
-Example #3: simple Related_TTP relationship from the Indicator to the TTP with id, timestamp, confidence, and Relationship_nature
+Example #3: simple Related_TTP relationship from the Indicator to the TTP 
 
 ### JSON Schema Serialization snippets
 
