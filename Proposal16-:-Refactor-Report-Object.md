@@ -31,7 +31,7 @@ Example #1: simple Report with Source and containing a TTP, an Indicator and a C
 
 Example #1:
 
-``json
+```json
 {
     "id": "example:rep-84e4d88f-44ea-4bcd-bbf3-b2c1c320bcbd",
     "type": "report",
@@ -111,7 +111,7 @@ Example #1:
     ],
         "relationship_nature": "Report Contains"
 }
-111  
+``` 
 
 ### JSON Schema Serialization snippets
 
