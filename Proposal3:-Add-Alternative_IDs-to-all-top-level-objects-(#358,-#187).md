@@ -29,15 +29,72 @@ This proposal presumes the approval of the proposal to "[Extend core constructs 
 
 ## Examples
 
-simple Indicator with Alternative ID
+Example #1: simple Indicator with Alternative ID
 
-simple Incident with Alternative_ID
+Example #2: simple Incident with Alternative_ID
 
-simple Campaign with Alternative_ID
+Example #3: simple Campaign with Alternative_ID
 
 ### JSON Schema Serialization snippets
 
+Example #1: 
 
+```JSON
+{
+	"id": "example:ind-b8e37090-5d62-45a1-ac2e-a88601b08432",
+	"type": "indicator",
+	"timestamp": { "value" : "2015-12-21T19:59:11.000000+00:00" },
+	"alternative_id": [
+		{
+			"value": "19-25665",
+			"definer": "ACME Indicator Repository"},
+		{"value" : "Trojan.Sakurel"}
+	],
+	"title": "Sakurel Malware",
+	"indicator_expression": "this would be an observable pattern for a particular file hash using the new CybOX patterning language under consideration",
+	"indicator_type": [
+		{
+			"value": "File Hash Watchlist",
+			"vocab": "indicator-type-vocab-1.1"			
+		}
+	]
+}
+```
+
+Example #2:
+
+```JSON
+{
+	"id": "example:inc-83422c77-904c-4dc1-aff5-5c38f3a2c55c",
+	"type": "incident",
+	"timestamp": { "value" : "2015-12-21T19:59:17.000000+00:00" },
+	"alternative_id": [
+		{
+			"value": "99374453700",
+			"definer": "HC CERT RTIR"
+		}
+	],
+	"title": "Anthem Breach",
+	"status": {
+		"value": "Incident Reported",
+		"vocab": "incident-status-vocab-1.0"
+	}
+}
+```
+
+Example #3:
+
+```JSON
+{
+	"id": "example:cam-83422c77-904c-4dc1-aff5-5c38f3a2c55c",
+	"type": "campaign",
+	"timestamp": { "value": "2015-12-21T19:59:17.000000+00:00" },
+	"alternative_id": [
+		{"value": "BlackVine"}
+	],
+	"title": "Black Vine Healthcare Campaign",
+}
+```
 
 ### JSON Serialization example snippets
 
