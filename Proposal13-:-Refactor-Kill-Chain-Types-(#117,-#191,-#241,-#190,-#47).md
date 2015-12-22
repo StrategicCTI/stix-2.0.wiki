@@ -20,6 +20,7 @@ Simple TTP (from proposal 1) with simple RelatedKillChainPhase relationship to p
 
 Example #1:
 
+```json
     {
         "id": "example:ttp-af3e707f-2fb9-49e5-8c37-14026ca0a5ff",
         "type": "killchain",
@@ -93,7 +94,7 @@ Example #1:
         ],
         "relationship_nature": {"value": "Contained Killchain Phase"}
     }
-      
+```
 
 Example #2:
 
