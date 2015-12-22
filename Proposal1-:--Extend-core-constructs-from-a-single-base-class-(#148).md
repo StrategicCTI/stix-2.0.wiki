@@ -97,14 +97,63 @@ Significantly simplifies the model and removes a TON of redundant property speci
 
 ## Examples
 
-simple TTP with id, timestamp, title
+Example #1: simple TTP with id, timestamp, title
 
-simple indicator with id, timestamp, title, pattern, Indicator_Type
+Example #2: simple indicator with id, timestamp, title, pattern, Indicator_Type
 
-simple Related_TTP relationship from the Indicator to the TTP with id, timestamp, confidence, and Relationship_nature = "Indicated TTP"
+Example #3: simple Related_TTP relationship from the Indicator to the TTP with id, timestamp, confidence, and Relationship_nature
 
 ### JSON Schema Serialization snippets
 
+Example #1:
+
+```json
+{
+	"id": "example:ttp-6796e1db-a84d-4017-87d5-cdebfe4303be",
+	"type": "malware-instance",
+	"timestamp": { "value" : "2015-12-21T19:59:11.000000+00:00" },
+	"title": "Sakurel Malware"
+}
+```
+
+Example #2:
+
+```json
+{
+	"id": "example:ind-b8e37090-5d62-45a1-ac2e-a88601b08432",
+	"type": "indicator",
+	"timestamp": { "value" : "2015-12-21T19:59:11.000000+00:00" },,
+	"title": "Sakurel Malware",
+	"indicator_expression": "this would be an observable pattern for a particular file hash using the new CybOX patterning language under consideration",
+	"indicator_type": [
+		{
+			"value": "File Hash Watchlist",
+			"vocab": "indicator-type-vocab-1.1"			
+		}
+	]
+}
+```
+
+Example #3:
+
+```json
+{
+	"id": "example:rel-fd81e9fb-5c3b-4922-9307-dd226079c00f",
+	"type": "related-ttp",
+	"timestamp": { "value" : "2015-12-21T19:59:12.000000+00:00" },
+	"confidence": {
+		"value": {
+			"value": "High",
+			"vocab": "high-medium-low-vocab-1.0"
+		}
+	}
+	"from": "example:ind-b8e37090-5d62-45a1-ac2e-a88601b08432",
+	"to": "example:ttp-6796e1db-a84d-4017-87d5-cdebfe4303be",
+	"relationship_nature": {
+		"value": "Indicated TTP"
+	}
+}
+```
 
 
 ### JSON Serialization example snippets
