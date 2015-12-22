@@ -13,17 +13,47 @@
 note that field name differences for information source are no longer relevant with abstracting Source and Relationships
 ## Examples
 
-simple indicator
-
-simple Source
-
-simple Related_Source relationship from Indicator to Source with Relationship_Nature ="Has Source"
+Example #1: simple indicator, simple Source, and simple Related_Source relationship from Indicator to Source with Relationship_Nature ="Has Source"
 
 
 
 ### JSON Schema Serialization snippets
 
+Example #1:
 
+```json
+{
+	"id": "example:src-83dc6b53-ac3d-40e0-82ef-eab173c7ee1e",
+	"type": "source",
+	"timestamp": { "value" : "2015-12-21T19:59:11.000000+00:00" },
+	"name": "US-CERT"
+}
+
+{
+	"id": "example:ind-b8e37090-5d62-45a1-ac2e-a88601b08432",
+	"type": "indicator",
+	"timestamp": { "value" : "2015-12-21T19:59:11.000000+00:00" },
+	"title": "Sakurel Malware",
+	"indicator_expression": "this would be an observable pattern for a particular file hash using the new CybOX patterning language under consideration",
+	"indicator_type": [
+		{
+			"value": "File Hash Watchlist",
+			"vocab": "indicator-type-vocab-1.1"			
+		}
+	]
+}
+
+{
+	"id": "example:rel-9d0c539e-a874-42c7-a055-3e900b98724f",
+	"type": "related-source",
+	"timestamp": { "value" : "2015-12-21T19:59:12.000000+00:00" },
+	"from": "example:ind-b8e37090-5d62-45a1-ac2e-a88601b08432",
+	"to": "example:src-83dc6b53-ac3d-40e0-82ef-eab173c7ee1e",
+	"relationship_nature": {
+		"value": "Has Source"
+	}
+}
+```
 
 ### JSON Serialization example snippets
 
