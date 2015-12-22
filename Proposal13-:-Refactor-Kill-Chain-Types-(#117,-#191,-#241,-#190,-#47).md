@@ -16,7 +16,7 @@ simple indicator (from proposal 1) with simple RelatedKillChainPhase relationshi
 Simple TTP (from proposal 1) with simple RelatedKillChainPhase relationship to phase in LM kill chain
 
 
-### JSON Schema Serialization snippets
+### JSON Serialization example snippets
 
 Example #1:
 
@@ -157,7 +157,7 @@ Example #3:
     }
       
 
-### JSON Serialization example snippets
+### JSON Schema Serialization snippets
 
 
 ## Open Questions
