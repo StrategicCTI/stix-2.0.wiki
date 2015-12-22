@@ -34,11 +34,16 @@ Dependent on resolving Issue [#148](https://github.com/STIXProject/schemas/issue
 
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/IDableConstructType.jpg)
 
-## JSON Schema Serialization snippets
+## Examples
 
+Example snippets are not really applicable here as this is simply saying that all instances of IDable constructs MUST specify an ID.
 
+### JSON Schema Serialization snippets
 
-## JSON Serialization example snippets
+N/A
 
+### JSON Serialization example snippets
+
+N/A
 
 ## Open Questions
