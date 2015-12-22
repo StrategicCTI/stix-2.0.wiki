@@ -104,7 +104,7 @@ Example #2:
         "type": "indicator",
         "timestamp": { "value" : "2015-12-21T19:59:11.000000+00:00" },
         "title": "Sakurel Malware",
-        "indicator_expression": "...",
+        "indicator_expression": "this would be an observable pattern for a particular file hash using the new CybOX patterning language under consideration",
         "indicator_type": [
             {
                 "value": "File Hash Watchlist",
