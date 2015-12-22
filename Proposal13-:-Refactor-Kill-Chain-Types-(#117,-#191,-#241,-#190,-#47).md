@@ -98,6 +98,7 @@ Example #1:
 
 Example #2:
 
+```json
     {
         "id": "example:ind-b8e37090-5d62-45a1-ac2e-a88601b08432",
         "type": "indicator",
@@ -120,17 +121,12 @@ Example #2:
         "to": "example:ttp-e1e4e3f7-be3b-4b39-b80a-a593cfd99a4f"
         "relationship_nature": {"value": "Related Killchain Phase"}	
     }
-
-    {
-        "id": "example:ttp-e1e4e3f7-be3b-4b39-b80a-a593cfd99a4f",
-        "type": "killchain-phase",
-        "timestamp": {"value": "2014-12-21T18:49:08.000246+00:00"},
-        "name": "Installation"
-    }
+```
       
 
 Example #3:
 
+```json
     {
         "id": "example:ttp-6796e1db-a84d-4017-87d5-cdebfe4303be",
         "type": "malware-instance",
@@ -155,7 +151,7 @@ Example #3:
     	"timestamp": {"value": "2014-12-21T18:49:08.000601+00:00"},
         "name": "Installation"
     }
-      
+```
 
 ### JSON Schema Serialization snippets
 
