@@ -25,7 +25,7 @@ New benefits:
 
 ## Examples
 
-Example #1: simple Report, simple Source, simple Contributing_Source relationship from the Report to the Source , simple Related_TTP from the Report to TTP, simple Related_Indicator from the Report to Indicator, simple Related_Campaign relationship from the Report to the Campaign
+Example #1: simple Report with Source and containing a TTP, an Indicator and a Campaign
 
 ### JSON Serialization example snippets
 
