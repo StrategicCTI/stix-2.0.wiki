@@ -63,7 +63,7 @@ Example #2:
     "value": "Hosting",	
     "vocab": "attacker-infrastructure-type-vocab-1.0"
   },
-  "_comment": "observable pattern characterizing the infrastructure would go here"
+  "observable_characterization": "observable pattern characterizing the infrastructure would go here"
 }
 
 {
