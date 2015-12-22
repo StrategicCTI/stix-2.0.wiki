@@ -31,7 +31,8 @@ Example #1:
 	"ttps": [
 		{
 			"id": "example:ttp-6796e1db-a84d-4017-87d5-cdebfe4303be",
-			"type": "malware-instance","value": "2015-12-21T19:59:11.000000+00:00"},
+			"type": "malware-instance",
+			"timestamp": {"value": "2015-12-21T19:59:11.000000+00:00"},
 			"name": "Sakurel Malware",
 			"malware_instance_type": {
 				"value": "Remote Access Trojan",
