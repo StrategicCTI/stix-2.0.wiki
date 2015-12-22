@@ -21,10 +21,11 @@ New benefits:
 
 ## Proposed Model
 
+![](https://github.com/StrategicCTI/stix-2.0/raw/master/Report-centric.jpg)
 
 ## Examples
 
-Example #1: simple Report, simple Source, simple Contributing_Source relationship from the Report to the Source with Relationship_Indicator = "Contributing Source", simple Related_TTP from the Report to TTP with Relationship_Nature = "Related TTP, simple Related_Indicator from the Report to Indicator with Relationship_Nature = "Related_Indicator, simple Related_Campaign relationship from the Report to the Campaign with Relationship_Nature = "Related Campaign"
+Example #1: simple Report, simple Source, simple Contributing_Source relationship from the Report to the Source , simple Related_TTP from the Report to TTP, simple Related_Indicator from the Report to Indicator, simple Related_Campaign relationship from the Report to the Campaign
 ### JSON Schema Serialization snippets
 
 Example #1:
