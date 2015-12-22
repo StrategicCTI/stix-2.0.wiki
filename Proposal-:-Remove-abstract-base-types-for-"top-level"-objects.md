@@ -8,6 +8,8 @@ It is proposed that each of the abstract base types for the "top-level" objects 
 
 ## Proposed Model
 
+The orange classes in the below model diagram are the "top level" objects and as you can see they would now extend directly from IDableConstructType.
+
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/IDableConstruct-centric.jpg)
 
 ## Examples
