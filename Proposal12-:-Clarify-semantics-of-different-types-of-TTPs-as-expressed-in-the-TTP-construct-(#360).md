@@ -24,18 +24,19 @@ Example #2: simple TA, simple MalwareInstance TTP, simple Infrastructure (IP add
 
 Example #1:
 
+```json
     {
         "id": "example:ttp-6796e1db-a84d-4017-87d5-cdebfe4303be",
         "type": "malware-instance",
         "timestamp": { "value" : "2015-12-21T19:59:11.000000+00:00" },
         "title": "Sakurel Malware"
     }
-   
+```
 
 Example #2:
 
 ```json
-    {
+{
 	"id": "example:ta-5971dd17-9930-45c9-9346-f33359fda030",
 	"type": "threat-actor",
 	"timestamp": {"value": "2015-12-21T21:54:19.000000+00:00"},
