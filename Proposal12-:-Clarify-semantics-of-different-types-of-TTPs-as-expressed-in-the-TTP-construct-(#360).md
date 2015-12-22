@@ -70,7 +70,7 @@ Example #2:
   "id": "example:ttp-a8e12797-a5a9-d0d6-bd87-28e7d69f409d",
   "type": "victim-targeting",
   "timestamp": {"value": "2015-12-21T19:59:11.000000+00:00"},
-  "title": "Black Vine Victim Targeting: Healthcare Sector",
+  "title": "Targeting of Healthcare Sector",
   "specification": "CIQ content for sector would go here. Still to be determined how to do this in JSON."
 }
 
