@@ -22,6 +22,9 @@ Example #2: simple TA, simple MalwareInstance TTP, simple Infrastructure (IP add
 
 ### JSON Schema Serialization snippets
 
+
+### JSON Serialization example snippets
+
 Example #1:
 
 ```json
@@ -93,9 +96,5 @@ Example #2:
   "relationship_nature": {"value": "Observed TTP"}
 }
 ```
-
-
-### JSON Serialization example snippets
-
 
 ## Open Questions
