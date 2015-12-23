@@ -1,15 +1,21 @@
 
 ## Issue Summary
 
+Currently STIXType contains list types (e.g. IndicatorsType) for each top-level construct that are nothing but containers for 1..* instances of that type.
+
+This is an unnecessary layer of complexity.
 
 ## Proposed
 
+Propose flattening these to simply be of the contained object type with a 0..* multiplicity.
 
 ## Proposed Model
 
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/Package-centric.jpg)
 
 ## Examples
+
+Example #1: simple package containing a single threat actor, a single relationship and three TTPs
 
 ### JSON Serialization example snippets
 
