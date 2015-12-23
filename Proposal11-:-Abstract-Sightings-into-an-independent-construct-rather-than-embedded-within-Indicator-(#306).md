@@ -7,8 +7,14 @@ Sightings are a very important and likely to be highly used part of the CTI doma
 * They reveal information as to the frequency and tempo of use for particular TTP yielding useful context for prioritization of investigation and other courses of action.
 * They reveal useful contextual information to understand victim targeting for particular adversary activity yielding useful context for getting ahead of the adversary and knowing where you should actively hunt.
 
+In the current model the structure for conveying sightings is embedded within the Indicator structure. This enables sightings to be specified for that particular Indicator but brings with it some significant limitations:
 
-### observations
+* Adding a Sighting to any Indicator involves actually modifying/versioning the Indicator itself
+* Specifying a Sighting on a 3rd party Indicator requires modifying the Indicator into ones own ID space even though the content of the actual Indicator has not changed and is still "owned" by the originating 3rd party
+* Versioning of Indicators and Sightings is more complex than necessary
+* It is not really possible to make any sort of analytical assertion on the Indicator or the Sighting separately
+
+### Observations vs Sightings: Common Confusions with the Current Model
 
 If you are simply reporting new observations without any context, the current intent of the model is to support this via specification of a simple Observation.
 
