@@ -26,9 +26,7 @@ Note that field name differences for information source are no longer relevant w
 
 ## Examples
 
-Example #1: simple indicator, simple Source, and simple Related_Source relationship from Indicator to Source with Relationship_Nature ="Has Source"
-
-
+Example #1: simple indicator with attributed source for the information
 
 ### JSON Schema Serialization snippets
 
