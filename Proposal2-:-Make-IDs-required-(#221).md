@@ -5,6 +5,8 @@ Currently the parsing of STIX content is complicated by an uncertainty whether o
 
 Dependent on resolving Issue [#148](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal1-:--Extend-core-constructs-from-a-single-base-class-(%23148)), the set of constructs that this change would affect are:
 
+(**bold** entries are currently existing "IDable constructs"; _italic_ entries are new "IDable constructs" depending on acceptance of other issue proposals)
+
 * **PackageType** (Presumes approval and resolution of [issue #383](https://github.com/STIXProject/schemas/issues/383))
 * **IndicatorType**
 * **IncidentType**
