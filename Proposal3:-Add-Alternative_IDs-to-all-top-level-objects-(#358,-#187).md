@@ -16,8 +16,10 @@ This proposal presumes the approval of the proposal to "[Extend core constructs 
 ### Actions
 
 * Create a new AlternativeIDType datatype in stixCommon that is a specialization of BasicString and has the following property:
-  * source : SourceType [0..1]
-    * _this property enables specifying a source/context for the alternative identifier_ (the use of SourceType presumes the approval of the proposal "[Abstract Source to top level construct rather than embedded only within other constructs (#233)](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233))"
+  * definer
+    * _this property enables specifying a simple definer/context for the alternative identifier_
+  * reference
+    * _this property enables specifying a reference for the alternative identifier_
 * Create the following property on IDableConstructType (presumes the approval of the proposal "[Extend core constructs from a single base class (#148)](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:--Extend-core-constructs-from-a-single-base-class-(%23148))"
   * Alternative_ID : AlternativeIDType [0..*]
 
