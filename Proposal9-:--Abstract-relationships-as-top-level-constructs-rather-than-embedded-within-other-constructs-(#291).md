@@ -1,7 +1,7 @@
 
 ## Issue Summary
 
-In STIX 1.2.1 relationships between IDable content are conveyed either implicitly through embedding of content or explicitly through a reference to the related content specified within the content at the ordination/root of the relationship.
+In STIX 1.2.1 relationships between IDable content are conveyed either implicitly through embedding of content or explicitly through a reference to the related content specified within the content at the origination/root of the relationship.
 
 This brings with it several limitations:
 
