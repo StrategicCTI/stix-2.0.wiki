@@ -1,6 +1,14 @@
 
 ## Issue Summary
 
+The current implementation in STIX 1.2.1 for specifying kill chains and referencing relevant kill chain phases is kind of a mess.
+
+* Kill chains can currently be specified either within TTPs or within TTP.
+* The current structure makes it difficult for a given kill chain phase to be specified as part of multiple kill chains (something common in the real world).
+* The KillChainPhaseReferenceType should not extend from KillChainPhaseType and should not allow duplicate information from the kill chain definitions. It simply reference a kill chain phase by ID (and, potentially, a kill chain by ID if kill chain phases can be included in multiple kill chains). See #41 for an explanation as to why.
+* The @phase_id attribute could be better named as @id and the reference attributes as @phase_idref, @kill_chain_idref (if phases may be present in multiple kill chains) or simply as @idref (if they cannot, because the only valid reference would be to a phase). The current attribute names are technically correct but are not consistent with the rest of STIX.
+* The fact that the @phase_id and @kill_chain_id attributes in KillChainPhaseReferenceType are optional is confusing. If these attributes are omitted, the reference is invalid. What does this mean? These attributes should be required or the expectation when they are omitted should be defined.
+* KillChainType contains an attribute called @number_of_phases. The number of phases can be calculated automatically, however, so the attribute is probably not necessary.
 
 ## Proposed
 
