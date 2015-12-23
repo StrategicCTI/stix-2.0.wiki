@@ -25,6 +25,8 @@ Utilize new Related_Victim relationship type to associate Incidents with particu
 
 ## Examples
 
+Example #1: simple incident with associated victim and associated victim targeting
+
 ### JSON Schema Serialization snippets
 
 
