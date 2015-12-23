@@ -8,6 +8,8 @@ Sightings are a very important and likely to be highly used part of the CTI doma
 * They reveal useful contextual information to understand victim targeting for particular adversary activity yielding useful context for getting ahead of the adversary and knowing where you should actively hunt.
 * They spur collaborative interchange and speed evolutionary understanding of threat context
 
+### Core Problem
+
 In the current model the structure for conveying sightings is embedded within the Indicator structure. This enables sightings to be specified for that particular Indicator but brings with it some significant limitations:
 
 * Adding a Sighting to any Indicator involves actually modifying/versioning the Indicator itself
