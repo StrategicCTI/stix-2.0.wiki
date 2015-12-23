@@ -45,20 +45,20 @@ The below list presumes that issue [#386](https://github.com/StrategicCTI/stix-2
 * **ThreatActorType**
 * **CampaignType**
 * **ExploitTargetType**
-  * _VulnerabilityType_ (Presumes approval of [proposal for issue #???]())
-  * _WeaknessType_ (Presumes approval of [proposal for issue #???]())
-  * _ConfigurationType_ (Presumes approval of [proposal for issue #???]())
-* **CourseOfActionType** (this is the concrete STIX class)
+  * _VulnerabilityType_ (Presumes approval of [proposal for issue #387](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
+  * _WeaknessType_ (Presumes approval of [proposal for issue #387](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
+  * _ConfigurationType_ (Presumes approval of [proposal for issue #387](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
+* **CourseOfActionType**
 * **ReportType**
 * ObservableBaseType
-  * ObservableType (Presumes approval of [proposal for issue #???]())
+  * ObservableType (Presumes approval of [proposal for issue #160](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal7-:-Make-Observable-structure-align-with-other-components-(%23160)))
 * **IdentityType**
-* _AssertionType_ (Presumes approval of [proposal for issue #???]())
-* _RelationshipBaseType_ (Presumes approval of [proposal for issue #???]())
+* _AssertionType_ (Presumes approval of [proposal for issue #291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
+* _RelationshipBaseType_ (Presumes approval of [proposal for issue #291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
   * There will be various specific relationship types derived from the base type
-* _SightingType_ (Presumes approval of [proposal for issue #???]())
-* _VictimType_ (Presumes approval of [proposal for issue #???]())
-* _SourceType_ (Presumes approval of [proposal for issue #???]())
+* _SightingType_ (Presumes approval of [proposal for issue #306](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal11-:-Abstract-Sightings-into-an-independent-construct-rather-than-embedded-within-Indicator-(%23306)))
+* _VictimType_ (Presumes approval of [proposal for issue #149](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal18:-Abstract-Victim-to-top-level-construct-rather-than-embedded-only-within-Incident-and-TTP-(%23149)))
+* _SourceType_ (Presumes approval of [proposal for issue #233](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal5-:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)))
 
 CybOX IDable constructs (this list is not asserted as complete):
 
