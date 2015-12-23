@@ -40,6 +40,7 @@ The below list presumes that issue [#386](https://github.com/StrategicCTI/stix-2
   * _InfrastructureType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
   * _AttackToolInformationType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
   * _PersonaType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _VictimTargetingType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
   * _KillChainType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
   * _KillChainPhaseType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
 * **ThreatActorType**
