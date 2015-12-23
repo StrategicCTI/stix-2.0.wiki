@@ -32,7 +32,7 @@ Example #3: simple Threat Actor, simple TTP, simple Related_TTP relationship fro
 
 Example #4: simple Report with Source and containing a TTP, an Indicator and a Campaign
 
-### JSON Schema Serialization snippets
+### JSON Serialization example snippets
 
 Example #1:
 
@@ -228,8 +228,7 @@ Example #4:
 }
 ```
 
-
-### JSON Serialization example snippets
+### JSON Schema Serialization snippets
 
 
 ## Open Questions
