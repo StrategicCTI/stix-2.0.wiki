@@ -8,8 +8,6 @@ Victim information is currently represented in two places:
 
 These are very similar constructs and it seems redundant and confusing to define them separately.
 
-, does it make sense to create a top-level "Victim" construct and use references from Incident and TTP?
-
 ## Proposed
 
 Create a new Victim class as a specialization of the IdentityType class to yield the ability to specify the identity of a specific victim or about targeting of particular victims.
