@@ -7,8 +7,11 @@
 
 ## Proposed Model
 
+Model for IndicatorType showing Sightings removed
+
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/Indicator-centric.jpg)
 
+Model for new Sightings constructs
 
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/Sighting-centric.jpg)
 
