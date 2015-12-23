@@ -13,11 +13,16 @@ This issue gets settled by the set of IDable constructs selected in the approval
 
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/IDableConstruct-centric.jpg)
 
-## JSON Schema Serialization snippets
+## Examples
 
+Examples are not really relevant for demonstrating the lack of something.
 
+### JSON Schema Serialization snippets
 
-## JSON Serialization example snippets
+N/A
 
+### JSON Serialization example snippets
+
+N/A
 
 ## Open Questions
