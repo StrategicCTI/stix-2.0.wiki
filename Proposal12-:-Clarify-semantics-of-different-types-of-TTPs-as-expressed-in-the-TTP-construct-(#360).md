@@ -1,12 +1,22 @@
 
 ## Issue Summary
 
+There is currently a lack of semantic clarity with regards to Attack Pattern, Malware, Exploit, Infrastructure, Tools, Personas, Victim Targeting and Kill Chains within TPP. It is the current semantic intent that each of these are separate types of TTP and a single TTP instance would not include more than one of them. If more than one of them is relevant within a given context they should be specified separately and then related to each other.
 
 ## Proposed
 
 ### Actions
 
-* 
+* Modify AttackPatternType to be a specialization of TTPType.
+* Modify MalwareInstanceType to be a specialization of TTPType.
+* Modify ExploitType to be a specialization of TTPType.
+* Modify InfrastructureType to be a specialization of TTPType.
+* Rename ToolInformationType to AttackerToolInformationType and make it a specialization of both TTPType and CYBOX:cyboxCommon:ToolInformationType.
+* Modify PersonaType to be a specialization of both TTPType and IdentityType.
+* Modify VictimTargetingType to be a specialization of both TTPType and VictimType.
+* Modify KillChainType to be a specialization of TTPType.
+* Modify KillChainPhaseType to be a specialization of TTPType.
+* Remove properties redundant with IDableConstructType from all TTP-related IDable classes
 
 ## Proposed Model
 
