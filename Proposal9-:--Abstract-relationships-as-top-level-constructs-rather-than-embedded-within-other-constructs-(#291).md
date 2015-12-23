@@ -1,21 +1,28 @@
 
 ## Issue Summary
 
+In STIX 1.2.1 relationships between IDable content are conveyed either implicitly through embedding of content or explicitly through a reference to the related content specified within the content at the ordination/root of the relationship.
+
+This brings with it several limitations:
+
+* If you want to assert a relationship you must actually change the content at the root of the relationship. This is likely to lead to very high rates of versioning churn that could be avoided with a different approach. It also leads to situation where Party B wishes to assert a relationship on content from Party A but must modify the content from Party A (and thus now issuing it as sourced from Party B) just to do this.
+* You cannot currently 'agree' with a relationship that someone has asserted between objects they have published. In some cases it is extremely valuable for someone to say they also think that object A and Object B are related. Currently you would need to produce your own object and assert the relationship from you own object to that object.
+* It is currently difficult to assert agreement with an object that someone else sent.
 
 ## Proposed
 
-* Create a new AssertionType class within stixCommon that is a specialization of the [IDableConstructType class]() and currently has a single property "Confidence" of ConfidenceType [0..1].
+* Create a new AssertionType class within stixCommon that is a specialization of the [IDableConstructType class](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal1-:--Extend-core-constructs-from-a-single-base-class-(%23148)) and currently has a single property "Confidence" of ConfidenceType [0..1].
 * Create a new "relationship" package/namespace within the STIX model.
 * Create a new abstract RelationshipBaseType class within the "relationship" package that is a specialization of AssertionType and has the following properties:
   * Is_Bidirectional : Boolean [1]
     * _this property specifies whether or not the assertion relationship should be interpreted in both directions_
   * Relationship_Nature : ControlledVocabularyStringType [0..1]
     * _this property allows characterization of the nature of the relationship being asserted (e.g., "AKA/Alias" between to Threat Actors)_
-  * To : IdentifierType [1]
+  * To : IDableConstructType [1]
     * _this property asserts the identifier of the target construct instance for the asserted relationship_
-  * From : IdentifierType [1]
+  * From : IDableConstructType [1]
     * _this property asserts the identifier of the source construct instance for the asserted relationship_
-* Create new classes for each specific type of CTI relationship (e.g., "RelatedTTPType") within the "relationship" package as a specialization of RelationshipBaseType.
+* Create new classes for each specific type of CTI relationship (e.g., "RelatedTTPType") within the "relationship" package as a specialization of RelationshipBaseType. For now, start with a general "Related" type for each IDableConstruct class (RelatedTTPType, RelatedObservationType, RelatedIndicatorType, etc.)
 
 ## Proposed Model
 
