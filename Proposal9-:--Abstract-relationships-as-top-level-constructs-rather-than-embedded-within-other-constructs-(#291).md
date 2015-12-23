@@ -26,9 +26,9 @@
 
 Example #1: simple TTP, simple Indicator, and simple Related_TTP relationship from the Indicator to the TTP
 
-Example #2: simple indicator, simple Source, and simple Related_Source relationship from Indicator to Source with Relationship_Nature ="Has Source"
+Example #2: simple indicator, simple Source, and simple Related_Source relationship from Indicator to Source
 
-Example #3: simple Threat Actor, simple ttp, simple Related_TTP relationship from TA to TTP with Relationship_Nature = "Observed TTP"
+Example #3: simple Threat Actor, simple TTP, simple Related_TTP relationship from TA to TTP
 
 Example #4: simple Report with Source and containing a TTP, an Indicator and a Campaign
 
