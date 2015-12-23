@@ -12,9 +12,22 @@ Due to the interdependencies and interactions between the changes for different 
 
 JSON examples are intended to be illustrative rather than normative. Style can easily change, type and property names need a naming convention consistency pass across entire model, kept as simple as possible, and there are likely errors here and there.
 
+We will tackle these proposals in discussions on the cti-stix list but also please feel free to register your thoughts and feedback within the relevant issues within the [STIXProject/Schemas tracker](https://github.com/STIXProject/schemas/issues) on github.
 
 Links to Proposals:
 
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
 * []()
 * []()
 * []()
