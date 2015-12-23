@@ -1,13 +1,13 @@
 
 ## Issue Summary
 
-Currently all core "IDable" constructs in STIX are defined separately with each one redefining the same set of basic shared properties. This leads to unnecessary complexity and maintainability issues.
+Currently all core "IDable" constructs (often referred to as "top-level objects" in STIX are defined separately with each one redefining the same set of basic shared properties. This leads to unnecessary complexity, parsing uncertainty and maintainability issues.
 
 ## Proposed Solution
 
 Define a new single base class for core "IDable" constructs specifying the set of shared properties and have each core "IDable" construct class be defined as an extension from the base class.
 
-This lends simplicity and maintainability to the data model but would not be visible in serialized instance content.
+This lends simplicity and maintainability to the data model but would not be visible in serialized instance content other than all such constructs consistently sharing the same base properties. This should also make parsing such structures much more straightforward as you always know what to expect.
 
 ### Set of shared properties
 
@@ -26,36 +26,30 @@ This lends simplicity and maintainability to the data model but would not be vis
 * Information_Source (presumes that issue [#233](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal:-Abstract-Source-to-top-level-construct-rather-than-embedded-only-within-other-constructs-(%23233)) will be resolved to abstract Source to its own IDable construct level, that issue [#291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)) will be resolved to abstract relationships to their own IDable construct level and that issue [#201](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:-Remove-either-embedded-or-referenced-relationships-(%23201)) will be resolved to deprecate embedded nesting of IDable constructs within each other. Thus information source for each IDable construct will be asserted via a relationship to a Source instance rather than as a direct property of the IDable construct.)
 
 ### List of core "IDable" constructs 
+The below list presumes that issue [#386](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal15-:-Remove-abstract-base-types-for-%22top-level%22-objects-(%23386)) will be resolved to remove the abstract base types for current "top-level" objects obviating them being included in this list.
+
 (**bold** entries are currently existing "IDable constructs"; _italic_ entries are new "IDable constructs" depending on acceptance of other issue proposals)
 
-* **PackageType** (Presumes approval of [proposal for issue #???]())
-* **IndicatorBaseType** (this is an abstract extension point)
-  * **IndicatorType** (this is the concrete STIX class)
-* **IncidentBaseType**(this is an abstract extension point)
-  * **IncidentType** (this is the concrete STIX class)
-* **TTPBaseType** (this is an abstract extension point)
-  * **TTPType** (this is the concrete STIX class)
-    * _AttackPatternType_ (Presumes approval of [proposal for issue #???]())
-    * _MalwareInstanceType_ (Presumes approval of [proposal for issue #???]())
-    * _ExploitType_ (Presumes approval of [proposal for issue #???]())
-    * _InfrastructureType_ (Presumes approval of [proposal for issue #???]())
-    * _AttackToolInformationType_ (Presumes approval of [proposal for issue #???]())
-    * _PersonaType_ (Presumes approval of [proposal for issue #???]())
-    * _KillChainType_ (Presumes approval of [proposal for issue #???]())
-    * _KillChainPhaseType_ (Presumes approval of [proposal for issue #???]())
-* **ThreatActorBaseType** (this is an abstract extension point)
-  * **ThreatActorType** (this is the concrete STIX class)
-* **CampaignBaseType** (this is an abstract extension point)
-  * **CampaignType** (this is the concrete STIX class)
-* **ExploitTargetBaseType** (this is an abstract extension point)
-  * **ExploitTargetType** (this is the concrete STIX class)
-    * _VulnerabilityType_ (Presumes approval of [proposal for issue #???]())
-    * _WeaknessType_ (Presumes approval of [proposal for issue #???]())
-    * _ConfigurationType_ (Presumes approval of [proposal for issue #???]())
-* **CourseOfActionBaseType** (this is an abstract extension point)
-  * **CourseOfActionType** (this is the concrete STIX class)
-* **ReportBaseType** (this is an abstract extension point)
-  * **ReportType** (this is the concrete STIX class)
+* **PackageType** (Presumes approval and resolution of [issue #383](https://github.com/STIXProject/schemas/issues/383))
+* **IndicatorType**
+* **IncidentType**
+* **TTPType**
+  * _AttackPatternType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _MalwareInstanceType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _ExploitType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _InfrastructureType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _AttackToolInformationType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _PersonaType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _KillChainType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+  * _KillChainPhaseType_ (Presumes approval of [proposal for issue #360](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal12-:-Clarify-semantics-of-different-types-of-TTPs-as-expressed-in-the-TTP-construct-(%23360)))
+* **ThreatActorType**
+* **CampaignType**
+* **ExploitTargetType**
+  * _VulnerabilityType_ (Presumes approval of [proposal for issue #???]())
+  * _WeaknessType_ (Presumes approval of [proposal for issue #???]())
+  * _ConfigurationType_ (Presumes approval of [proposal for issue #???]())
+* **CourseOfActionType** (this is the concrete STIX class)
+* **ReportType**
 * ObservableBaseType
   * ObservableType (Presumes approval of [proposal for issue #???]())
 * **IdentityType**
