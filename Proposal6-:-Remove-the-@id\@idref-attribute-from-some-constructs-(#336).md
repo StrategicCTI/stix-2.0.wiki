@@ -1,11 +1,13 @@
 
 ## Issue Summary
 
+There are many constructs in STIX (and CybOX) that have @id and @idref fields where you may not expect it (MalwareType, for example). We should evaluate whether these fields are actually necessary and remove them when they aren't.
+
+One potential rule of thumb is that if we don't want to require an ID then we shouldn't have an ID field (this avoids optional IDs).
 
 ## Proposed
 
-
-This issue gets settled by the set of IDable constructs selected in the approval of proposal [Extend core constructs from a single base class (#148)](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:--Extend-core-constructs-from-a-single-base-class-(%23148)).
+This issue gets settled by the set of IDable constructs selected in the approval [#148](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal1-:--Extend-core-constructs-from-a-single-base-class-(%23148)).
 
 ## Proposed Model
 
