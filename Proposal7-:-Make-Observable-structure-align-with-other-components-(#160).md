@@ -23,6 +23,8 @@ Example #1: simple observation of a file with a particular hash
 
 Example #1:
 
+_the below example snippet envisions numerous refactoring changes to CybOX similar to and driven by the set of proposals in the STIX 2.0 Round 1 Strawman (e.g. deriving form IDableConstruct, relationships as separate objects, no embedding of IDable content)._
+
 ```json
 {
 	"id": "example:obj-fa7de07b-ee02-4773-8cac-fa7161a7f998",
