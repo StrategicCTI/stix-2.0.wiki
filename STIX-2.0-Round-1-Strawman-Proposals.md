@@ -10,6 +10,8 @@ Due to the interdependencies and interactions between the changes for different 
 
 The JSON example snippets provided in the proposals are intended to be illustrative rather than normative. Style can easily change, type and property names need a naming convention consistency pass across entire model, kept as simple as possible, and there are likely errors here and there.
 
+It is our intent to provide JSON Schema serialization snippets in addition to the JSON serialization example snippets. We have not had time to pull them together yet. Assistance would be appreciated.
+
 The STIX 2.0 Round 1 Strawman draft UML model is available in the ?? branch of the specifications repository.
 
 We will tackle these proposals in discussions on the cti-stix list but also please feel free to register your thoughts and feedback within the relevant issues within the [STIXProject/Schemas tracker](https://github.com/STIXProject/schemas/issues) on github.
