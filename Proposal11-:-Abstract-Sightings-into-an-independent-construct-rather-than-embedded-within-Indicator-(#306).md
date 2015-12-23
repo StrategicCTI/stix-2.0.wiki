@@ -133,9 +133,9 @@ Example #4:
 }
 ```
 
-
-
 ### JSON Serialization example snippets
 
 
 ## Open Questions
+
+* Should Sightings be able to point to IDable constructs other than Indicators?
