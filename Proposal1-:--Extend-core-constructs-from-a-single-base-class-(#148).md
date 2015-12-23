@@ -75,10 +75,9 @@ Actions:
 
 * Create a new IDableConstruct class in stixCommon with properties for the shared properties listed above
 * Create new VersionType enumeration in stixCommon with a single literal of "stix-2.0"
-* Modify each IDableConstruct type (e.g. IndicatorBaseType) identified above by making them specializations of the IDableConstructType class and removing any property definitions that are redundant with the shared properties defined on the IDableConstruct class
+* Modify each IDableConstruct type (e.g. IndicatorType) identified above by making them specializations of the IDableConstructType class or contextual specialization thereof (e.g. IdentityType) and removing any property definitions that are redundant with the shared properties defined on the IDableConstruct class
 
-
-Significantly simplifies the model and removes a TON of redundant property specifications.
+Significantly simplifies the model, yields much greater consistency and removes a TON of redundant property specifications.
 
 ## Proposed Model
 
