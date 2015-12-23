@@ -1,16 +1,29 @@
 
 ## Issue Summary
 
+The source of STIX information is currently captured on many core constructs using InformationSourceType on properties with varying names.
+
+The varying property names cause confusion and having the source as an embedded property within other constructs limits its pivoting ability for sources of content as well as with other identity-based constructs.
+
+There is a stated desire from the community to be able to treat source as a separate concept/construct that can be related to various content and eventually support evaluative metadata about sources such as reliability and credibility.
 
 ## Proposed
 
+Create a new Source class as a specialization of the IdentityType class to yield the ability to specify identifying details of a given source.
+
+Include the following properties on the new Source class:
+
+* Tools: ToolInformationType [0..*]
+* References: URI [0..*]
+
+Presuming approval of [#291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)), create a new Related_Source relationship type that can be asserted from any STIX IDable construct instance to a Source instance to specify it as the source of that content.
 
 ## Proposed Model
 
-
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/Source-centric.jpg)
 
-note that field name differences for information source are no longer relevant with abstracting Source and Relationships
+Note that field name differences for information source are no longer relevant with abstracting Source and Relationships.
+
 ## Examples
 
 Example #1: simple indicator, simple Source, and simple Related_Source relationship from Indicator to Source with Relationship_Nature ="Has Source"
