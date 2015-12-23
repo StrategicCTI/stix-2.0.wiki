@@ -1,18 +1,35 @@
 
 ## Issue Summary
 
-Given
-no embedding
-relationships are separate constructs
+This issue presumes that:
+
+* Issue #148 will result in all IDable constructs being derived from a common base class
+* Issue #201 will result in prohibition of any IDable construct content being embedded within other IDable construct content except for Package
+* Issue #291 will result in all relationships between IDable constructs being defined using separate relationship-based constructs rather than within the related IDable constructs themselves
+
+Given all of the above, the basic structure of the Report object as it exists in STIX 1.2.1 should likely change significantly.
+
+The purpose of the Report object is to convey some context to some set of STIX content.
+In STIX 1.2.1, the Report object could be thought of as a file folder that specified some shared context (like a cover page to the folder) and then specified inline or referenced the set of content that the context applies to.
+
+Given the above likely issue resolutions for STIX 2.0 the following will be true:
+
+* it will no longer be possible to specify the content embedded within the Report object itself
+references to STIX content (which in reality are simply relationships between the Report and the content) will be specified using separate relationship-based constructs
+* the relationship-based constructs will very likely be IDable constructs themselves so the relationships to the content relevant for the Report will be specified external to the Report construct itself.
+* This leaves the Report construct much more like just the report cover page rather than a container like a folder. This cover page (Report construct) would still convey context like title & description (likely inherited from the IDable construct base class) and intent (likely the only remaining native property of the Report class.
 
 ## Proposed
 
-Report becomes more of a report cover page for asserting context
-All relevant content for the report are asserted using separate relationships from the Report to the individual content
+Report becomes more of a report cover page for asserting context.
 
-* Report is defined as a specialization/extension from AssertionType
-* All content properties inside Report are removed and only Intent remains
+Actions:
 
+* make Report an extension from the Assertion class making it an IDable construct with the ability to specify Confidence in the context being asserted by the Report
+* remove all duplicate properties from Report that it gets from base IDable construct class
+* this means Report Header reduces down to only Intent which can be flattened out to a property directly of the Report class
+* remove all of the content list aggregators (e.g. Indicators) from Report class
+* Reports will be conveyed by specifying a Report object to capture the report context and then a set of externally defined relationship objects asserting a "Report Contains" relationship from the Report to the relevant content
 
 New benefits:
 
