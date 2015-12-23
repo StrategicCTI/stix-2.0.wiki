@@ -50,8 +50,7 @@ The below list presumes that issue [#386](https://github.com/StrategicCTI/stix-2
   * _ConfigurationType_ (Presumes approval of [proposal for issue #387](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal17:-Clarify-semantics-of-different-types-of-Exploit-Targets-as-expressed-in-the-Exploit-Target-construct-(%23387)))
 * **CourseOfActionType**
 * **ReportType**
-* ObservableBaseType
-  * ObservableType (Presumes approval of [proposal for issue #160](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal7-:-Make-Observable-structure-align-with-other-components-(%23160)))
+* cyboxObservationType (Presumes approval of [proposal for issue #160](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal7-:-Make-Observable-structure-align-with-other-components-(%23160)))
 * **IdentityType**
 * _AssertionType_ (Presumes approval of [proposal for issue #291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
 * _RelationshipBaseType_ (Presumes approval of [proposal for issue #291](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal9-:--Abstract-relationships-as-top-level-constructs-rather-than-embedded-within-other-constructs-(%23291)))
