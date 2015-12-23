@@ -1,6 +1,4 @@
-
-
-?? Proposals covering ?? tracker issues including:
+The STIX 2.0 Round 1 Strawman proposals include ?? proposals covering ?? tracker issues including:
 
 * ?? Top Ten Roadmap issues (??)
 * ?? other issues
