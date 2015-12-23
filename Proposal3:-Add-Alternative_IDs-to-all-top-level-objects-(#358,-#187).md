@@ -7,11 +7,11 @@ Such fields for alternative identifiers currently exist on Indicators (Alternati
 
 It would be useful for such capabilities to exist for all STIX IDable constructs with a consistent naming convention.
 
-This is the same issue as "[Add "External_ID" field to all major components (#187)](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal-:-Add-%22External_ID%22-field-to-all-major-components-(%23187))"
+This is the same issue as "[#187](https://github.com/STIXProject/schemas/issues/187)"
 
 ## Proposed
 
-This proposal presumes the approval of the proposal to "[Extend core constructs from a single base type (#148)]()".
+This proposal presumes the approval of the proposal to "[Extend core constructs from a single base type (#148)](https://github.com/StrategicCTI/stix-2.0/wiki/Proposal1-:--Extend-core-constructs-from-a-single-base-class-(%23148))".
 
 ### Actions
 
