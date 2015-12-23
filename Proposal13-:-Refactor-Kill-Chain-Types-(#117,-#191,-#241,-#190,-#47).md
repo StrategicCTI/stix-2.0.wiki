@@ -12,6 +12,23 @@ The current implementation in STIX 1.2.1 for specifying kill chains and referenc
 
 ## Proposed
 
+### Actions
+
+* Make KillChainType a specialization of TTPType
+* Remove all properties from KillChainType except "definer" and "reference"
+* Make KillChainPhaseType a specialization of TTPType
+* Remove all native properties from KillChainPhaseType
+* Create a new RelatedKillChainPhaseType relationship type with the To property constrained to KillChainPhaseType
+* Create a new ContainedKillChainPhaseType relationship type that:
+  * is a specialization of RelatedKillChainPhaseType
+  * has a single required property "ordinality" : NonNegativeInteger [1]
+  * has its From property constrained to KillChainType
+
+With this proposed solution:
+* kill chains can be simply and unambiguously specified by specifying an instance of KillChainType, separate instances of KillChainPhaseType for each kill chain phase and then an instance of ContainedKillChainPhaseType for each kill chain phase specifying its ordinality within the kill chain being specified.
+* related kill chain phases can easily and unambiguously be specified for any Indicators or TTPs using instances of RelatedKillChainPhaseType
+* there are no longer unnecessary or overlapping properties
+* kill chain phases can now easily be leveraged across multiple kill chains without conflict.
 
 ## Proposed Model
 
