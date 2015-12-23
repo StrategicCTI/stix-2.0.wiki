@@ -22,7 +22,7 @@ This brings with it several limitations:
     * _this property asserts the identifier of the target construct instance for the asserted relationship_
   * From : IDableConstructType [1]
     * _this property asserts the identifier of the source construct instance for the asserted relationship_
-* Create new classes for each specific type of CTI relationship (e.g., "RelatedTTPType") within the "relationship" package as a specialization of RelationshipBaseType. For now, start with a general "Related" type for each IDableConstruct class (RelatedTTPType, RelatedObservationType, RelatedIndicatorType, etc.)
+* Create new classes for each specific type of CTI relationship (e.g., "RelatedTTPType") within the "relationship" package as a specialization of RelationshipBaseType. For now, start with a general "Related" type for each IDableConstruct class (RelatedTTPType, RelatedObservationType, RelatedIndicatorType, etc.) where the new "Related" relationship type constrains the To end of the relationship to be an IDable construct of the type appropriate for that relationship.
 
 ## Proposed Model
 
