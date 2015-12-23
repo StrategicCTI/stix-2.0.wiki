@@ -101,7 +101,7 @@ Example #1:
     "to": [
         "example:ttp-6796e1db-a84d-4017-87d5-cdebfe4303be",
     ],
-        "relationship_nature": "Report Contains"
+    "relationship_nature": "Report Contains"
 }
 
 {
@@ -112,7 +112,7 @@ Example #1:
     "to": [
         "example:ind-b8e37090-5d62-45a1-ac2e-a88601b08432",
     ],
-        "relationship_nature": "Report Contains"
+    "relationship_nature": "Report Contains"
 }
 
 {
@@ -123,7 +123,7 @@ Example #1:
     "to": [
         "example:cam-83422c77-904c-4dc1-aff5-5c38f3a2c55c",
     ],
-        "relationship_nature": "Report Contains"
+    "relationship_nature": "Report Contains"
 }
 ``` 
 
