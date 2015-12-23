@@ -193,3 +193,4 @@ Example #4:
 ## Open Questions
 
 * Should Sightings be able to point to IDable constructs other than Indicators?
+* Is there consensus on the semantic and mechanism differences between observations and sightings?
