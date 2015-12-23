@@ -1,9 +1,31 @@
 
 ## Issue Summary
 
+Sightings are a very important and likely to be highly used part of the CTI domain.
+
+* They give confirmation of asserted relationships between particular observable patterns and particular TTPs thus increasing confidence in the effectiveness of particular Indicators.
+* They reveal information as to the frequency and tempo of use for particular TTP yielding useful context for prioritization of investigation and other courses of action.
+* They reveal useful contextual information to understand victim targeting for particular adversary activity yielding useful context for getting ahead of the adversary and knowing where you should actively hunt.
+
+
+### observations
+
+If you are simply reporting new observations without any context, the current intent of the model is to support this via specification of a simple Observation.
+
+If you are reporting new observations and wish to convey a simple context that they may be of interest or seem suspicious/funky without any further detail, the current intent of the model is to convey the observations as simple Observations and then include a Report linking these Observations and applying a simple "suspicious" context to them.
+
+If you have decided that some new observations are of significant interest to dig further into and investigate in an attempt to discovering and capture further context for them (and possibly share what you have learned), the current intent of the model is to convey this using an Incident with appropriate associations to the Observations and to any other context discovered (TTPs, Victims, ThreatActors, other Observations or Indicators, etc.).
+
+If you wish to convey that a new observation appears to match an observable pattern defined in an Indicator (either shared or internally developed), the current intent of the model is to convey this as a Sighting of that Indicator with the option of including the actual Observation if desired.
+
+### sighting other objects
 
 ## Proposed
 
+
+observations
+
+sighting other objects
 
 ## Proposed Model
 
