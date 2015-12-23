@@ -81,10 +81,10 @@ Significantly simplifies the model, yields much greater consistency and removes 
 
 ## Proposed Model
 
-
+IDableConstructType class with shared properties
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/IDableConstructType.jpg)
 
-
+Set of IDable constructs and their specialization/inheritance chains
 ![](https://github.com/StrategicCTI/stix-2.0/raw/master/IDableConstruct-centric.jpg)
 
 
