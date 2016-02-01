@@ -9,6 +9,9 @@
 |structured_markings (optional)|Array<StructuredMarking>|The set of “Level 2” markings (see STIX specification) applied to this object.|
 |----controlled_structures (required)|Array<String>|A list of path selection statements (e.g. JSONPath), rooted at the top-level object that structured_markings is contained in, that the marking_refs apply to.|
 |----marking_refs (required)|Array<IDFormat>|The list of markings that apply to the fields selected by controlled_structures.|
+|external_ids (optional)|Array<ExternalID>|A list of IDs from external contexts/systems|
+|----id (required)|IDFormat|The external ID itself|
+|----url (optional)|URL|A link to the construct in the external context/system.|
 
 
 
@@ -24,3 +27,6 @@
 |----type (required)|data-marking|The type of construct this is.|Open question whether this property only exists on Package or on any IDable construct|
 | ----marking_type (required)|String|The type of marking this represents.|Open question whether this property only exists on Package or on any IDable construct|
 |----(other fields to represent marking data)|Various|Used to represent the marking itself.|Open question whether this property only exists on Package or on any IDable construct|
+|----marking_refs (required)|Array<IDFormat>|The list of markings that apply to the fields selected by controlled_structures.|
+|external_ids (optional)|Array<ExternalID>|A list of IDs from external contexts/systems|The below sub-property is the only non-consensus item for external_ids|
+|----source_tool_ref (optional)|String|An embedded reference to a Tool Object identifyingier for the system that the external ID is defined in.|It is an open question exactly what this property needs to be able to refer to: organization? context? tool?|
