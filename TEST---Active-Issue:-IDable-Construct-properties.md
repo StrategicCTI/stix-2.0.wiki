@@ -5,7 +5,10 @@
 |---|---|---|
 |id (required)|IDFormat|A globally unique identifier for this object|
 |type (required)|String|The type of construct being represented. This is a fixed value for each top-level object, formatted as all lowercase with ‘-’ as a separator (e.g. attack-pattern). This is a serialization-based field and derives from the type of the construct in the model.|
-|
+|marking_refs (optional)|Array<IDFormat>|The set of “Level 1” markings (see STIX specification) applied to this object.|
+|structured_markings (optional)|Array<StructuredMarking>|The set of “Level 2” markings (see STIX specification) applied to this object.|
+|----controlled_structures (required)|Array<String>|A list of path selection statements (e.g. JSONPath), rooted at the top-level object that structured_markings is contained in, that the marking_refs apply to.|
+|----marking_refs (required)|Array<IDFormat>|The list of markings that apply to the fields selected by controlled_structures.|
 
 
 
