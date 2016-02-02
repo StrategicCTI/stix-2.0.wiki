@@ -1,4 +1,5 @@
-
+## Consensus
+There is general agreement that top-level objects across CTI (STIX and CybOX) should extend from a common base class (have a common set of properties). This was agreed to at the face to face and has not been challenged. Discussion still remains to reach consensus on the common set of properties that should be on this common base class and what they should be named.
 
 ## Consensus Properties
 |Property Name|Type|Description|
