@@ -60,7 +60,7 @@ Example #1: simple indicator with attributed source for the information
 	"timestamp": "2015-12-21T19:59:11Z",
 	"title": "Sakurel Malware",
 	"indicator_expression": "this would be an observable pattern for a particular file hash using the new CybOX patterning language under consideration",
-	"indicator_type": ["value": "File Hash Watchlist"]
+	"indicator_type": ["File Hash Watchlist"]
 }
 
 {
@@ -69,7 +69,7 @@ Example #1: simple indicator with attributed source for the information
 	"timestamp": "2015-12-21T19:59:12Z",
 	"from": "example:ind-b8e37090-5d62-45a1-ac2e-a88601b08432",
 	"to": "example:src-83dc6b53-ac3d-40e0-82ef-eab173c7ee1e",
-	"relationship_nature": "value": "Has Source"
+	"relationship_nature": "Has Source"
 }
 ```
 
